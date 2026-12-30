@@ -22,13 +22,13 @@
 		<meta name="dtb:maxPageNumber" content="0"/>
 	</head>
 	<docTitle>
-		<text>{{ title }}</text>
+		<text>{{ title | e }}</text>
 	</docTitle>
 	<navMap>
 		{% for item in items %}
 		<navPoint id="{{item.id}}">
 			<navLabel>
-				<text>{{item.title}}</text>
+				<text>{{item.title | e }}</text>
 			</navLabel>
 			<content src="{{item.id}}.xhtml" />
 			{% if item.toc | length %}
